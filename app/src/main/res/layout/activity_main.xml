@@ -8,7 +8,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:paddingBottom="40dp"
-    android:background="@drawable/imagem"
+    android:background="@drawable/fundoimg"
     tools:context=".MainActivity">
 
 
@@ -73,7 +73,7 @@
                         android:layout_height="80dp"
                         android:id="@+id/EditAltura"
                         android:textSize="26sp"
-                        android:hint="@string/Hintm"
+                        android:hint="@string/metro"
                         android:layout_marginEnd="6dp"
                         android:textAlignment="center"
                         android:textColor="@color/black"/>
@@ -87,10 +87,11 @@
         android:id="@+id/btCalc"
         android:layout_marginTop="20dp"
         android:text="@string/calcular_imc"
+        android:textColor="@color/black"
         android:textSize="16sp"
         android:layout_gravity="center"
-        android:backgroundTint="@color/marromBtn"
-        android:drawableLeft="@drawable/love_svgrepo_com"
+        android:backgroundTint="@color/purple"
+        android:drawableLeft="@drawable/riot"
 
         />
 
@@ -100,7 +101,7 @@
         android:id="@+id/txtResultado"
         android:text="RESULTADO"
         android:textSize="20sp"
-        android:textColor="@color/marromResult"
+        android:textColor="@color/black"
         android:textStyle="bold"
         android:layout_gravity="center"
         android:layout_marginTop="10dp"
@@ -109,12 +110,11 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:id="@+id/txtNome"
-        android:text="Eliza Oliveira"
+        android:text="Wallace Costa"
         android:textSize="20sp"
-        android:textColor="@color/marromResult"
+        android:textColor="@color/black"
         android:textStyle="bold"
         android:layout_gravity="center"
-        android:layout_marginBottom="16dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
